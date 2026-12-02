@@ -80,13 +80,14 @@ echo "$(id -u -n) ALL=(ALL) NOPASSWD: ALL" | sudo dd of=/etc/sudoers.d/$(id -u -
 ### Install Build Dependencies
 
 ```
-sudo dnf install -y cc make flex bison xmlto
-sudo dnf install -y nss-devel nss-tools nss-util-devel
-sudo dnf install -y libevent-devel unbound-devel audit-libs-devel pam-devel libselinux-devel libseccomp-devel ldns-devel libcurl-devel
-sudo dnf install -y git
+sudo dnf install -y \
+  cc make flex bison xmlto \
+  nss-devel nss-tools nss-util-devel \
+  libevent-devel unbound-devel audit-libs-devel pam-devel libselinux-devel libseccomp-devel ldns-devel libcurl-devel \
+  git
 ```
 
-also useful:
+also useful (but not available on debian?):
 
 ```
 sudo dnf install -y pretty-git-prompt
@@ -96,6 +97,8 @@ sudo dnf install -y pretty-git-prompt
 
 ```
 git clone --origin libreswan https://github.com/libreswan/libreswan.git
+```
+```
 cd libreswan
 ```
 
@@ -115,27 +118,27 @@ sudo make install-base
 Assuming a minimal install of Fedora Server:
 
 ```
-sudo dnf install -y diffstat
-sudo dnf install -y valgrind
-sudo dnf install -y strongswan
-sudo dnf install -y openssl
-sudo dnf install -y bind bind-dnssec-utils
-sudo dnf install -y python3-pexpect
-sudo dnf install -y socat
-sudo dnf install -y netcat
-sudo dnf install -y net-tools # ifconfig route
-sudo dnf install -y rsync
-sudo dnf install -y ocspd
-sudo dnf install -y nsd
-sudo dnf install -y patch
-sudo dnf install -y unbound
-sudo dnf install -y fping
-sudo dnf install -y jq
-sudo dnf install -y checksec
-sudo dnf install -y ansible-playbook
-sudo dnf install -y linux-system-roles
-sudo dnf install -y sshpass
-sudo dnf install -y strongswan-sqlite
+sudo dnf install -y \
+  diffstat \
+  valgrind \
+  strongswan strongswan-sqlite \
+  openssl \
+  bind bind-dnssec-utils \
+  python3-pexpect \
+  socat \
+  netcat \
+  net-tools \
+  rsync \
+  ocspd \
+  nsd \
+  patch \
+  unbound \
+  fping \
+  jq \
+  checksec \
+  ansible-playbook \
+  linux-system-roles \
+  sshpass
 ```
 
 ### Generate the PKI keys and signed DNSSEC zones
