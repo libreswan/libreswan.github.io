@@ -1,7 +1,7 @@
 <!-- file-is-title -->
 
-Here are the most common reasons for something being flagged as
-`Slop`.
+Here are the most common reasons for something being flagged as `Low
+Quality`.
 
 ## Pull-Requests
 
