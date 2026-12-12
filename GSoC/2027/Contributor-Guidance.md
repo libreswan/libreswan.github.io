@@ -1,6 +1,14 @@
 <!-- file-is-title -->
 
-Submissions must comply to all GSoC [rules](https://summerofcode.withgoogle.com/rules).
+# Libreswan Has Not Announced Plans for GSoC
+
+**Approaching Libreswan before Google has announced participating
+organizations is viewed as queue jumping.**
+
+## Guidance
+
+Submissions must comply to all GSoC
+[rules](https://summerofcode.withgoogle.com/rules).
 
 You will likely find the document [What is Google Summer of
 Code?](https://google.github.io/gsocguides/student/), that is part of
@@ -43,7 +51,8 @@ Don't be lazy, the result won't impress:
 ## First Step
 
 - send a brief e-mail to **gsoc at libreswan.org**
-  <br>(the archives are not public)
+
+  (the archives are not public)
 
   Please include:
 
@@ -59,15 +68,11 @@ Don't be lazy, the result won't impress:
   If you have additional questions, definitely include those.
 
   This is important.  It helps us know that we're interacting with a
-  GSoC candidate, and not another [Jia Tan
+  GSoC candidate, and not a member of the [Jia Tan
   collective](https://en.wikipedia.org/wiki/XZ_Utils_backdoor).
 
   Please resist the temptation to contact individual developers
-  directly.  Be it via e-mail, Linked In, or other social media.
-
-  We can also be contacted by sending e-mail to the [developer mailing
-  list](https://lists.libreswan.org/mailman3/lists/swan-dev.lists.libreswan.org/)
-  or on [IRC](/IRC).
+  directly.  Be it via e-mail, Linked-In, or other social media.
 
 ## Next steps
 
